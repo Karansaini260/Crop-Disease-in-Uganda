@@ -1,2 +1,20 @@
-# Crop-Disease-in-Uganda
-Working with a dataset of crop disease images from Uganda, learners build and train a convolutional neural network to classify images into five categories. They explore how to improve the performance of a computer vision model by using pre-trained models and optimizing training with techniques like Callbacks
+# Crop Disease in Uganda 🌾
+
+Classifies crop disease images from **Uganda** field data into five categories
+using CNNs. *(Guided project completed as part of a Coursera learning path.)*
+
+## ✨ What It Does
+- CNN training on crop disease imagery
+- Pre-trained model fine-tuning
+- Training optimization with Callbacks (EarlyStopping, ReduceLROnPlateau)
+
+## 🚀 Getting Started
+```bash
+jupyter notebook
+```
+
+## 🛠️ Built With
+- Python · TensorFlow/Keras
+
+## 📄 License
+MIT
